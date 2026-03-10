@@ -1,0 +1,18 @@
+#Name: bpRNA_PDB_91
+#Length: 23
+#PageNumber: 1
+GGCCAAAgGCCCUUUUCAGGGCC
+.......(.(.((....)).).)
+EEEEEEESISISSHHHHSSISIS
+NNNNNNNNNNNNNNNNNNNNNNN
+S1 8..8 "g" 23..23 "C"
+S2 10..10 "C" 21..21 "G"
+S3 12..13 "CU" 18..19 "AG"
+H1 14..17 "UUUC" (13,18) U:A 
+I1.1 9..9 "G" (8,23) g:C 
+I1.2 22..22 "C" (21,10) G:C 
+I2.1 11..11 "C" (10,21) C:G 
+I2.2 20..20 "G" (19,12) G:C 
+E1 1..7 "GGCCAAA" 
+NCBP1 8 g 23 C S1
+segment1 4bp 8..13 gGCCCU 18..23 AGGGCC

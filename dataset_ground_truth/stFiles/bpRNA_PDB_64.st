@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_64
+#Length: 8
+#PageNumber: 0
+CCCNGGGG
+........
+EEEEEEEE
+NNNNNNNN

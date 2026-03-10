@@ -1,0 +1,22 @@
+#Name: bpRNA_PDB_469
+#Length:  27 
+#PageNumber: 1
+UGCUCCUAGUACGAGAGGACCGGAGUG
+.(((((..()(((..)))...))))).
+ESSSSSMMSSSSSHHSSSMMMSSSSSE
+NNNNNNNNNNNNNNNNNNNNNNNNNNN
+S1 2..6 "GCUCC" 22..26 "GGAGU"
+S2 9..10 "GU" 9..10 "GU"
+S3 11..13 "ACG" 16..18 "AGG"
+H1 10..9 "" (9,10) G:U 
+H2 14..15 "AG" (13,16) G:A 
+M1.1 7..8 "UA" (6,22) C:G (10,9) U:G 
+M1.2 11..10 "" (10,9) U:G (18,11) G:A 
+M1.3 19..21 "ACC" (18,11) G:A (6,22) C:G 
+E1 1..1 "U" 
+E2 27..27 "G" 
+NCBP1 11 A 18 G S3
+NCBP2 13 G 16 A S3
+segment1 5bp 2..6 GCUCC 22..26 GGAGU
+segment2 1bp 9..9 G 10..10 U
+segment3 3bp 11..13 ACG 16..18 AGG

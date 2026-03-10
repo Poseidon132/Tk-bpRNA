@@ -1,0 +1,12 @@
+#Name: bpRNA_PDB_317
+#Length: 17
+#PageNumber: 1
+UCGGGCCXAUACCCCGA
+.((((.......)))).
+ESSSSHHHHHHHSSSSE
+NNNNNNNNNNNNNNNNN
+S1 2..5 "CGGG" 13..16 "CCCG"
+H1 6..12 "CCXAUAC" (5,13) G:C 
+E1 1..1 "U" 
+E2 17..17 "A" 
+segment1 4bp 2..5 CGGG 13..16 CCCG

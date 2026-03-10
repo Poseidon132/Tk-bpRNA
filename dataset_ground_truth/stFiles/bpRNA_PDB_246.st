@@ -1,0 +1,12 @@
+#Name: bpRNA_PDB_246
+#Length: 17
+#PageNumber: 1
+GGGGAUUGAAAAUCCCC
+...(..........)..
+EEESHHHHHHHHHHSEE
+NNNNNNNNNNNNNNNNN
+S1 4..4 "G" 15..15 "C"
+H1 5..14 "AUUGAAAAUC" (4,15) G:C 
+E1 1..3 "GGG" 
+E2 16..17 "CC" 
+segment1 1bp 4..4 G 15..15 C

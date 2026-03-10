@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_147
+#Length: 6
+#PageNumber: 0
+UGUGGU
+......
+EEEEEE
+NNNNNN

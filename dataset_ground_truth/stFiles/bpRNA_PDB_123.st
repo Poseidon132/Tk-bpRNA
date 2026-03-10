@@ -1,0 +1,14 @@
+#Name: bpRNA_PDB_123
+#Length:  20 
+#PageNumber: 1
+GACAGUCUCUACGGAGACUG
+()((((((((..))))))))
+SSSSSSSSSSHHSSSSSSSS
+NNNNNNNNNNNNNNNNNNNN
+S1 1..2 "GA" 1..2 "GA"
+S2 3..10 "CAGUCUCU" 13..20 "GGAGACUG"
+H1 2..1 "" (1,2) G:A 
+H2 11..12 "AC" (10,13) U:G 
+NCBP1 1 G 2 A S1
+segment1 1bp 1..1 G 2..2 A
+segment2 8bp 3..10 CAGUCUCU 13..20 GGAGACUG

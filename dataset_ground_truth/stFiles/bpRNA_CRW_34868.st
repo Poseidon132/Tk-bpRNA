@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_34868
+#Length: 10
+#PageNumber: 0
+GGCGGAUGUA
+..........
+EEEEEEEEEE
+NNNNNNNNNN

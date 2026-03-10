@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_198
+#Length: 13
+#PageNumber: 1
+GACUGGGGCGGUC
+(((((...)))))
+SSSSSHHHSSSSS
+NNNNNNNNNNNNN
+S1 1..5 "GACUG" 9..13 "CGGUC"
+H1 6..8 "GGG" (5,9) G:C 
+segment1 5bp 1..5 GACUG 9..13 CGGUC

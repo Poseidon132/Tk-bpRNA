@@ -1,0 +1,12 @@
+#Name: bpRNA_CRW_34804
+#Length: 14
+#PageNumber: 1
+CCAAGUGGAUCAAG
+.((.........))
+ESSHHHHHHHHHSS
+NNNNNNNNNNNNNN
+S1 2..3 "CA" 13..14 "AG"
+H1 4..12 "AGUGGAUCA" (3,13) A:A 
+E1 1..1 "C" 
+NCBP1 3 A 13 A S1
+segment1 2bp 2..3 CA 13..14 AG

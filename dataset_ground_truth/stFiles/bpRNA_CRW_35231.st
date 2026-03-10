@@ -1,0 +1,11 @@
+#Name: bpRNA_CRW_35231
+#Length: 14
+#PageNumber: 1
+GGCGGAUGUAGCCA
+(((.......))).
+SSSHHHHHHHSSSE
+NNNNNNNNNNNNNN
+S1 1..3 "GGC" 11..13 "GCC"
+H1 4..10 "GGAUGUA" (3,11) C:G 
+E1 14..14 "A" 
+segment1 3bp 1..3 GGC 11..13 GCC

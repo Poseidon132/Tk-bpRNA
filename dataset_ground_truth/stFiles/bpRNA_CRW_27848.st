@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_27848
+#Length: 13
+#PageNumber: 0
+GUCCGUUCCGCCA
+.............
+EEEEEEEEEEEEE
+NNNNNNNNNNNNN

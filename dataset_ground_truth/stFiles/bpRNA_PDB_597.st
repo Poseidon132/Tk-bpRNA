@@ -1,0 +1,22 @@
+#Name: bpRNA_PDB_597
+#Length: ,35,
+#PageNumber: 2
+#Warning: Structure contains linked PK-segments of same sizes 1 and 1. Using PK brackets for the more 5' segment
+CUGCUGGCUAAGGCAUGAAAGUGCUAUGCCUGCUG
+((((.((([.(((((((..))))))])))).))))
+SSSSISSSBBSSSSSSSHHSSSSSSBSSSSISSSS
+NNNNNNNNKNNNNNNNNNNNNNNNNKNNNNNNNNN
+S1 1..4 "CUGC" 32..35 "GCUG"
+S2 6..8 "GGC" 28..30 "GCC"
+S3 11..11 "A" 27..27 "U"
+S4 12..17 "GGCAUG" 20..25 "AGUGCU"
+H1 18..19 "AA" (17,20) G:A 
+B1 9..10 "UA" (8,28) C:G (27,11) U:A PK{1}
+B2 26..26 "A" (25,12) U:G (11,27) A:U PK{1}
+I1.1 5..5 "U" (4,32) C:G 
+I1.2 31..31 "U" (30,6) C:G 
+PK1 1bp 9..9 26..26 B1 9..10 B2 26..26
+PK1.1 9 U 26 A
+NCBP1 2 U 34 U S1
+NCBP2 17 G 20 A S4
+segment1 14bp 1..17 CUGCUGGCUAAGGCAUG 20..35 AGUGCUAUGCCUGCUG

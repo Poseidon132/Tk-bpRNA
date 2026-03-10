@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_57
+#Length: 14
+#PageNumber: 1
+GGCGGUGAAAUGCC
+(((((....)))))
+SSSSSHHHHSSSSS
+NNNNNNNNNNNNNN
+S1 1..5 "GGCGG" 10..14 "AUGCC"
+H1 6..9 "UGAA" (5,10) G:A 
+NCBP1 5 G 10 A S1
+segment1 5bp 1..5 GGCGG 10..14 AUGCC

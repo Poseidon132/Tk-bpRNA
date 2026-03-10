@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_515
+#Length: 10
+#PageNumber: 0
+GGCAGCAGCC
+..........
+EEEEEEEEEE
+NNNNNNNNNN

@@ -1,0 +1,11 @@
+#Name: bpRNA_CRW_46369
+#Length: 14
+#PageNumber: 1
+GAGGACUGAAAAUC
+...((.......))
+EEESSHHHHHHHSS
+NNNNNNNNNNNNNN
+S1 4..5 "GA" 13..14 "UC"
+H1 6..12 "CUGAAAA" (5,13) A:U 
+E1 1..3 "GAG" 
+segment1 2bp 4..5 GA 13..14 UC

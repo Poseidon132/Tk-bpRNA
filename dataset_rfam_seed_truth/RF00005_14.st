@@ -1,0 +1,2 @@
+GCTGATATGGCTCAGTTGGTAGAGCGCACCCTTGGTAAGGGTGAGGTCCCCAGTTCGACTCTGGGTATCAGCA
+(((((((..((((........)))).(((((.......))))).....(((((.......)))))))))))).

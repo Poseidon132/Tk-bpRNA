@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_171
+#Length: 8
+#PageNumber: 0
+CCCCGGGG
+........
+EEEEEEEE
+NNNNNNNN

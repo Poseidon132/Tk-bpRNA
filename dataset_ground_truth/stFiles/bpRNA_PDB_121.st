@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_121
+#Length: 6
+#PageNumber: 0
+UGAGGU
+......
+EEEEEE
+NNNNNN

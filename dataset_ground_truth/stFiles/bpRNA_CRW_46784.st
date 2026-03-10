@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_46784
+#Length: 14
+#PageNumber: 0
+CGGGAUAGCUCAGU
+..............
+EEEEEEEEEEEEEE
+NNNNNNNNNNNNNN

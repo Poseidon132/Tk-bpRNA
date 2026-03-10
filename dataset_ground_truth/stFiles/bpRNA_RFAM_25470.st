@@ -1,0 +1,14 @@
+#Name: bpRNA_RFAM_25470
+#Length: 19
+#PageNumber: 1
+GGCGACUGGUGAGUACGCC
+.((((((....))).))).
+ESSSSSSHHHHSSSBSSSE
+NNNNNNNNNNNNNNNNNNN
+S1 2..4 "GCG" 16..18 "CGC"
+S2 5..7 "ACU" 12..14 "AGU"
+H1 8..11 "GGUG" (7,12) U:A 
+B1 15..15 "A" (14,5) U:A (4,16) G:C 
+E1 1..1 "G" 
+E2 19..19 "C" 
+segment1 6bp 2..7 GCGACU 12..18 AGUACGC

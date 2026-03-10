@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_92
+#Length: 13
+#PageNumber: 1
+GGUGCAUGGCACC
+((((.....))))
+SSSSHHHHHSSSS
+NNNNNNNNNNNNN
+S1 1..4 "GGUG" 10..13 "CACC"
+H1 5..9 "CAUGG" (4,10) G:C 
+segment1 4bp 1..4 GGUG 10..13 CACC

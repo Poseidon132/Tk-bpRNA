@@ -1,0 +1,15 @@
+#Name: bpRNA_PDB_430
+#Length: 20
+#PageNumber: 1
+ACUUGGUUUAGGUAAUGAGU
+((((.(((....)).)))))
+SSSSBSSSHHHHSSBSSSSS
+NNNNNNNNNNNNNNNNNNNN
+S1 1..4 "ACUU" 17..20 "GAGU"
+S2 6..6 "G" 16..16 "U"
+S3 7..8 "UU" 13..14 "UA"
+H1 9..12 "UAGG" (8,13) U:U 
+B1 5..5 "G" (4,17) U:G (16,6) U:G 
+B2 15..15 "A" (14,7) A:U (6,16) G:U 
+NCBP1 8 U 13 U S3
+segment1 7bp 1..8 ACUUGGUU 13..20 UAAUGAGU

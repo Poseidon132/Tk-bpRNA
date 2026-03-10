@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_115
+#Length: 17
+#PageNumber: 1
+GCCAGACUGAAGAUCUG
+..((((.......))))
+EESSSSHHHHHHHSSSS
+NNNNNNNNNNNNNNNNN
+S1 3..6 "CAGA" 14..17 "UCUG"
+H1 7..13 "CUGAAGA" (6,14) A:U 
+E1 1..2 "GC" 
+segment1 4bp 3..6 CAGA 14..17 UCUG

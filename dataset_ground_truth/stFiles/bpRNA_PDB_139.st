@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_139
+#Length: 15
+#PageNumber: 1
+GAGAGUUGGGCUCUC
+((((((...))))))
+SSSSSSHHHSSSSSS
+NNNNNNNNNNNNNNN
+S1 1..6 "GAGAGU" 10..15 "GCUCUC"
+H1 7..9 "UGG" (6,10) U:G 
+segment1 6bp 1..6 GAGAGU 10..15 GCUCUC

@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_202
+#Length: 14
+#PageNumber: 1
+GGACCGGAAGGUCC
+((((((..))))))
+SSSSSSHHSSSSSS
+NNNNNNNNNNNNNN
+S1 1..6 "GGACCG" 9..14 "AGGUCC"
+H1 7..8 "GA" (6,9) G:A 
+NCBP1 6 G 9 A S1
+segment1 6bp 1..6 GGACCG 9..14 AGGUCC

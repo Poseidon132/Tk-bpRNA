@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_52036
+#Length: 10
+#PageNumber: 0
+GGCUCGGUAG
+..........
+EEEEEEEEEE
+NNNNNNNNNN

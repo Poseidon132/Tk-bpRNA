@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_668
+#Length: 13
+#PageNumber: 0
+NNNGACUUAAGUC
+.............
+EEEEEEEEEEEEE
+NNNNNNNNNNNNN

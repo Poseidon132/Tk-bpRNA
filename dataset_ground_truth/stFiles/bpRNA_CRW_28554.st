@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_28554
+#Length: 4
+#PageNumber: 0
+GCCU
+....
+EEEE
+NNNN

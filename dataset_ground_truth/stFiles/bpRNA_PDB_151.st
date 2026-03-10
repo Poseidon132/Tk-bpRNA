@@ -1,0 +1,12 @@
+#Name: bpRNA_PDB_151
+#Length: 15
+#PageNumber: 1
+GGCUCUCAGUGAGCC
+((((((..).)))))
+SSSSSSHHSBSSSSS
+NNNNNNNNNNNNNNN
+S1 1..5 "GGCUC" 11..15 "GAGCC"
+S2 6..6 "U" 9..9 "G"
+H1 7..8 "CA" (6,9) U:G 
+B1 10..10 "U" (9,6) G:U (5,11) C:G 
+segment1 6bp 1..6 GGCUCU 9..15 GUGAGCC

@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_583
+#Length: 10
+#PageNumber: 0
+CCGGCGCCGG
+..........
+EEEEEEEEEE
+NNNNNNNNNN

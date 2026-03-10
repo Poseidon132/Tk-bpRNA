@@ -1,0 +1,17 @@
+#Name: bpRNA_PDB_93
+#Length:  22 
+#PageNumber: 1
+CAGACUUCGGUCGCAGAGAUGG
+(.((((..)))))(((..))).
+SBSSSSHHSSSSSSSSHHSSSE
+NNNNNNNNNNNNNNNNNNNNNN
+S1 1..1 "C" 13..13 "G"
+S2 3..6 "GACU" 9..12 "GGUC"
+S3 14..16 "CAG" 19..21 "AUG"
+H1 7..8 "UC" (6,9) U:G 
+H2 17..18 "AG" (16,19) G:A 
+B1 2..2 "A" (1,13) C:G (12,3) C:G 
+E1 22..22 "G" 
+NCBP1 16 G 19 A S3
+segment1 5bp 1..6 CAGACU 9..13 GGUCG
+segment2 3bp 14..16 CAG 19..21 AUG

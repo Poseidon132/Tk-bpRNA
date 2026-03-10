@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_95
+#Length: 14
+#PageNumber: 1
+GGUUCAGUUGAACC
+(((((....)))))
+SSSSSHHHHSSSSS
+NNNNNNNNNNNNNN
+S1 1..5 "GGUUC" 10..14 "GAACC"
+H1 6..9 "AGUU" (5,10) C:G 
+segment1 5bp 1..5 GGUUC 10..14 GAACC

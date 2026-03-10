@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_19509
+#Length: 16
+#PageNumber: 0
+UCAUACCAGCACUACA
+................
+EEEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNNN

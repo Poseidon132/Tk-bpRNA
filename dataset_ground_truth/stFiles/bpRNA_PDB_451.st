@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_451
+#Length: 16
+#PageNumber: 0
+GUGGUCUGAUGAGGCC
+................
+EEEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNNN

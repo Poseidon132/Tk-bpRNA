@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_417
+#Length: 12
+#PageNumber: 0
+CGCGAAUUAGCG
+............
+EEEEEEEEEEEE
+NNNNNNNNNNNN

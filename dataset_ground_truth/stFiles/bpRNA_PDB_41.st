@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_41
+#Length: 13
+#PageNumber: 1
+GGUGCAUAGCACC
+((((((.))))))
+SSSSSSHSSSSSS
+NNNNNNNNNNNNN
+S1 1..6 "GGUGCA" 8..13 "AGCACC"
+H1 7..7 "U" (6,8) A:A 
+NCBP1 6 A 8 A S1
+segment1 6bp 1..6 GGUGCA 8..13 AGCACC

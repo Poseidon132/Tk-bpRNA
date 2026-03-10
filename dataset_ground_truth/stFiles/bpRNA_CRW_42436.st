@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_42436
+#Length: 14
+#PageNumber: 0
+UCCGACUAGUUCCG
+..............
+EEEEEEEEEEEEEE
+NNNNNNNNNNNNNN

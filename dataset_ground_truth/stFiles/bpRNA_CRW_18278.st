@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_18278
+#Length: 16
+#PageNumber: 0
+GAUCAUACCAGCACUA
+................
+EEEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNNN

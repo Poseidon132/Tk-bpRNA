@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_44984
+#Length: 8
+#PageNumber: 0
+UCAGGAUA
+........
+EEEEEEEE
+NNNNNNNN

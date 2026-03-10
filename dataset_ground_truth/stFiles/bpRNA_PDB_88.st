@@ -1,0 +1,13 @@
+#Name: bpRNA_PDB_88
+#Length: 16
+#PageNumber: 1
+GGGUGCGAGAGCGUCA
+.((((((..)))))).
+ESSSSSSHHSSSSSSE
+NNNNNNNNNNNNNNNN
+S1 2..7 "GGUGCG" 10..15 "AGCGUC"
+H1 8..9 "AG" (7,10) G:A 
+E1 1..1 "G" 
+E2 16..16 "A" 
+NCBP1 7 G 10 A S1
+segment1 6bp 2..7 GGUGCG 10..15 AGCGUC

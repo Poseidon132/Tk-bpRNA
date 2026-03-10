@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_618
+#Length: 9
+#PageNumber: 0
+GCCUGCCUG
+.........
+EEEEEEEEE
+NNNNNNNNN

@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_94
+#Length: 14
+#PageNumber: 1
+GGUUCAGAAGAACC
+((((((..))))))
+SSSSSSHHSSSSSS
+NNNNNNNNNNNNNN
+S1 1..6 "GGUUCA" 9..14 "AGAACC"
+H1 7..8 "GA" (6,9) A:A 
+NCBP1 6 A 9 A S1
+segment1 6bp 1..6 GGUUCA 9..14 AGAACC

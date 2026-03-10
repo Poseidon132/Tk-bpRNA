@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_49050
+#Length: 15
+#PageNumber: 0
+GUCGGGAUAGCUCAG
+...............
+EEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNN

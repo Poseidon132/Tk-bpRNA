@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_648
+#Length: 7
+#PageNumber: 0
+AAAAAAA
+.......
+EEEEEEE
+NNNNNNN

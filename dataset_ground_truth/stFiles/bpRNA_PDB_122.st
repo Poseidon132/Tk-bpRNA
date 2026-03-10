@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_122
+#Length: 12
+#PageNumber: 1
+GGACUXXXGUCC
+(((((..)))))
+SSSSSHHSSSSS
+NNNNNNNNNNNN
+S1 1..5 "GGACU" 8..12 "XGUCC"
+H1 6..7 "XX" (5,8) U:X 
+NCBP1 5 U 8 X S1
+segment1 5bp 1..5 GGACU 8..12 XGUCC

@@ -1,0 +1,13 @@
+#Name: bpRNA_PDB_340
+#Length: 17
+#PageNumber: 1
+GGGCCUUGCCAAGGUCC
+((.((((...)))).))
+SSISSSSHHHSSSSISS
+NNNNNNNNNNNNNNNNN
+S1 1..2 "GG" 16..17 "CC"
+S2 4..7 "CCUU" 11..14 "AAGG"
+H1 8..10 "GCC" (7,11) U:A 
+I1.1 3..3 "G" (2,16) G:C 
+I1.2 15..15 "U" (14,4) G:C 
+segment1 6bp 1..7 GGGCCUU 11..17 AAGGUCC

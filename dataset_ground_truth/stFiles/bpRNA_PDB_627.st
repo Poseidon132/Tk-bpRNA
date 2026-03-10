@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_627
+#Length: 8
+#PageNumber: 0
+GUGTAXAC
+........
+EEEEEEEE
+NNNNNNNN

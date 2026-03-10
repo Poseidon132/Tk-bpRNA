@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_35194
+#Length: 4
+#PageNumber: 0
+GGCG
+....
+EEEE
+NNNN

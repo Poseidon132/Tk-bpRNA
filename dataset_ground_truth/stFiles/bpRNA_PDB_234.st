@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_234
+#Length: 12
+#PageNumber: 0
+GGACUUCGGUCC
+............
+EEEEEEEEEEEE
+NNNNNNNNNNNN

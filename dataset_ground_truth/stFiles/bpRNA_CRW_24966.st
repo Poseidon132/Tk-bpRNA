@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_24966
+#Length: 15
+#PageNumber: 0
+GGGGGUGUAGCUCAG
+...............
+EEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNN

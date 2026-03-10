@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_76
+#Length: 13
+#PageNumber: 1
+GGUGCUUAGCACC
+(((((...)))))
+SSSSSHHHSSSSS
+NNNNNNNNNNNNN
+S1 1..5 "GGUGC" 9..13 "GCACC"
+H1 6..8 "UUA" (5,9) C:G 
+segment1 5bp 1..5 GGUGC 9..13 GCACC

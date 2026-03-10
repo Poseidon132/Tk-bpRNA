@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_571
+#Length: 6
+#PageNumber: 0
+CGUACG
+......
+EEEEEE
+NNNNNN

@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_233
+#Length: 12
+#PageNumber: 1
+GGGCGCAAGCCU
+(((((..)))))
+SSSSSHHSSSSS
+NNNNNNNNNNNN
+S1 1..5 "GGGCG" 8..12 "AGCCU"
+H1 6..7 "CA" (5,8) G:A 
+NCBP1 5 G 8 A S1
+segment1 5bp 1..5 GGGCG 8..12 AGCCU

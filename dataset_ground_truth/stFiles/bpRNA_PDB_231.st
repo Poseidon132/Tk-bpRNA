@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_231
+#Length: 12
+#PageNumber: 1
+GGGCGAAAGCCU
+(((......)))
+SSSHHHHHHSSS
+NNNNNNNNNNNN
+S1 1..3 "GGG" 10..12 "CCU"
+H1 4..9 "CGAAAG" (3,10) G:C 
+segment1 3bp 1..3 GGG 10..12 CCU

@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_308
+#Length: 14
+#PageNumber: 1
+GGCACUUCGGUGCC
+((((((..))))))
+SSSSSSHHSSSSSS
+NNNNNNNNNNNNNN
+S1 1..6 "GGCACU" 9..14 "GGUGCC"
+H1 7..8 "UC" (6,9) U:G 
+segment1 6bp 1..6 GGCACU 9..14 GGUGCC

@@ -1,0 +1,23 @@
+#Name: bpRNA_PDB_53
+#Length:  29 
+#PageNumber: 1
+GGCCGAGUAGUGUUGGGUCGCGAAAGGCC
+.(((((()((((......)))).))))).
+ESSSSSSSSSSSHHHHHHSSSSMSSSSSE
+NNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+S1 2..6 "GCCGA" 24..28 "AAGGC"
+S2 7..8 "GU" 7..8 "GU"
+S3 9..12 "AGUG" 19..22 "CGCG"
+H1 8..7 "" (7,8) G:U 
+H2 13..18 "UUGGGU" (12,19) G:C 
+M1.1 7..6 "" (6,24) A:A (8,7) U:G 
+M1.2 9..8 "" (8,7) U:G (22,9) G:A 
+M1.3 23..23 "A" (22,9) G:A (6,24) A:A 
+E1 1..1 "G" 
+E2 29..29 "C" 
+NCBP1 6 A 24 A S1
+NCBP2 9 A 22 G S3
+NCBP3 5 G 25 A S1
+segment1 5bp 2..6 GCCGA 24..28 AAGGC
+segment2 1bp 7..7 G 8..8 U
+segment3 4bp 9..12 AGUG 19..22 CGCG

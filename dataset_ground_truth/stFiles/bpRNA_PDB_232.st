@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_232
+#Length: 12
+#PageNumber: 1
+GGGCGAGAGCCU
+(((((..)))))
+SSSSSHHSSSSS
+NNNNNNNNNNNN
+S1 1..5 "GGGCG" 8..12 "AGCCU"
+H1 6..7 "AG" (5,8) G:A 
+NCBP1 5 G 8 A S1
+segment1 5bp 1..5 GGGCG 8..12 AGCCU

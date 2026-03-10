@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_45340
+#Length: 15
+#PageNumber: 0
+GUCGGGACAGCUCAG
+...............
+EEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNN

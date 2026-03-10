@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_47257
+#Length: 16
+#PageNumber: 0
+GUCGGGAUAGCUCAGG
+................
+EEEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNNN

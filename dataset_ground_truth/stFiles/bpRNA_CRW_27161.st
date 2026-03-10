@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_27161
+#Length: 6
+#PageNumber: 0
+GGGAUU
+......
+EEEEEE
+NNNNNN

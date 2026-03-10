@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_81
+#Length: 14
+#PageNumber: 1
+GGUACUAUGUACCA
+(((((...))))).
+SSSSSHHHSSSSSE
+NNNNNNNNNNNNNN
+S1 1..5 "GGUAC" 9..13 "GUACC"
+H1 6..8 "UAU" (5,9) C:G 
+E1 14..14 "A" 
+segment1 5bp 1..5 GGUAC 9..13 GUACC

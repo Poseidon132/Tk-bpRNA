@@ -1,0 +1,21 @@
+#Name: bpRNA_PDB_142
+#Length:  23 
+#PageNumber: 1
+GAGCGAAGACGAAAGUCGAGCUC
+((((()(((((..))))).))))
+SSSSSSSSSSSHHSSSSSMSSSS
+NNNNNNNNNNNNNNNNNNNNNNN
+S1 1..4 "GAGC" 20..23 "GCUC"
+S2 5..6 "GA" 5..6 "GA"
+S3 7..11 "AGACG" 14..18 "AGUCG"
+H1 6..5 "" (5,6) G:A 
+H2 12..13 "AA" (11,14) G:A 
+M1.1 5..4 "" (4,20) C:G (6,5) A:G 
+M1.2 7..6 "" (6,5) A:G (18,7) G:A 
+M1.3 19..19 "A" (18,7) G:A (4,20) C:G 
+NCBP1 11 G 14 A S3
+NCBP2 7 A 18 G S3
+NCBP3 5 G 6 A S2
+segment1 4bp 1..4 GAGC 20..23 GCUC
+segment2 1bp 5..5 G 6..6 A
+segment3 5bp 7..11 AGACG 14..18 AGUCG

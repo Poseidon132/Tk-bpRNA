@@ -1,0 +1,11 @@
+#Name: bpRNA_PDB_261
+#Length: 12
+#PageNumber: 1
+GGCUGAAGGGCC
+(((((..)))))
+SSSSSHHSSSSS
+NNNNNNNNNNNN
+S1 1..5 "GGCUG" 8..12 "GGGCC"
+H1 6..7 "AA" (5,8) G:G 
+NCBP1 5 G 8 G S1
+segment1 5bp 1..5 GGCUG 8..12 GGGCC

@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_19903
+#Length: 2
+#PageNumber: 0
+GG
+..
+EE
+NN

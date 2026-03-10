@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_235
+#Length: 12
+#PageNumber: 0
+GGCCGAAAGGCC
+............
+EEEEEEEEEEEE
+NNNNNNNNNNNN

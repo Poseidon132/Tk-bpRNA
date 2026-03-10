@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_438
+#Length: 14
+#PageNumber: 1
+GGCGCAUCGGCGCC
+(((((....)))))
+SSSSSHHHHSSSSS
+NNNNNNNNNNNNNN
+S1 1..5 "GGCGC" 10..14 "GCGCC"
+H1 6..9 "AUCG" (5,10) C:G 
+segment1 5bp 1..5 GGCGC 10..14 GCGCC

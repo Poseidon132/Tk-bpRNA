@@ -1,0 +1,10 @@
+#Name: bpRNA_PDB_25
+#Length: 14
+#PageNumber: 1
+GGGUCUUCGGGUCC
+((((((..))))))
+SSSSSSHHSSSSSS
+NNNNNNNNNNNNNN
+S1 1..6 "GGGUCU" 9..14 "GGGUCC"
+H1 7..8 "UC" (6,9) U:G 
+segment1 6bp 1..6 GGGUCU 9..14 GGGUCC

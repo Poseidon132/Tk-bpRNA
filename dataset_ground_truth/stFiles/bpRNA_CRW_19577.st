@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_19577
+#Length: 16
+#PageNumber: 0
+UCAUACCAGCACUACA
+................
+EEEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNNN

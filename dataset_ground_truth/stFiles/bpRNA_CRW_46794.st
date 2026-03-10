@@ -1,0 +1,11 @@
+#Name: bpRNA_CRW_46794
+#Length: 17
+#PageNumber: 1
+CGGGAAGCUCAGUGGAG
+.........(......)
+EEEEEEEEESHHHHHHS
+NNNNNNNNNNNNNNNNN
+S1 10..10 "C" 17..17 "G"
+H1 11..16 "AGUGGA" (10,17) C:G 
+E1 1..9 "CGGGAAGCU" 
+segment1 1bp 10..10 C 17..17 G

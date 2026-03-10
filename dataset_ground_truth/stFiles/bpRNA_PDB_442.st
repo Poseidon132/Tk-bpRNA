@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_442
+#Length: 8
+#PageNumber: 0
+CGCAIGCG
+........
+EEEEEEEE
+NNNNNNNN

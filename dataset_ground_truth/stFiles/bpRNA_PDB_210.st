@@ -1,0 +1,12 @@
+#Name: bpRNA_PDB_210
+#Length: 15
+#PageNumber: 1
+GGAGAUCGCACUCCA
+(((((....))))).
+SSSSSHHHHSSSSSE
+NNNNNNNNNNNNNNN
+S1 1..5 "GGAGA" 10..14 "ACUCC"
+H1 6..9 "UCGC" (5,10) A:A 
+E1 15..15 "A" 
+NCBP1 5 A 10 A S1
+segment1 5bp 1..5 GGAGA 10..14 ACUCC

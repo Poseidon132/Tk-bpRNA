@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_608
+#Length: 12
+#PageNumber: 0
+CGCGAXUUAGCG
+............
+EEEEEEEEEEEE
+NNNNNNNNNNNN

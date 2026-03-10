@@ -1,0 +1,19 @@
+#Name: bpRNA_PDB_378
+#Length:  26 
+#PageNumber: 1
+GAGCUGCAGCACGAAAGUGACGGCUC
+(((((((.)((((..)))).))))))
+SSSSSSSHSSSSSHHSSSSMSSSSSS
+NNNNNNNNNNNNNNNNNNNNNNNNNN
+S1 1..6 "GAGCUG" 21..26 "CGGCUC"
+S2 7..7 "C" 9..9 "G"
+S3 10..13 "CACG" 16..19 "AGUG"
+H1 8..8 "A" (7,9) C:G 
+H2 14..15 "AA" (13,16) G:A 
+M1.1 7..6 "" (6,21) G:C (9,7) G:C 
+M1.2 10..9 "" (9,7) G:C (19,10) G:C 
+M1.3 20..20 "A" (19,10) G:C (6,21) G:C 
+NCBP1 13 G 16 A S3
+segment1 6bp 1..6 GAGCUG 21..26 CGGCUC
+segment2 1bp 7..7 C 9..9 G
+segment3 4bp 10..13 CACG 16..19 AGUG

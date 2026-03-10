@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_140
+#Length: 6
+#PageNumber: 0
+UUCGCG
+......
+EEEEEE
+NNNNNN

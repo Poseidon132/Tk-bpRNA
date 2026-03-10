@@ -1,0 +1,12 @@
+#Name: bpRNA_PDB_83
+#Length: 17
+#PageNumber: 1
+GGGGAUUGAAAAUCCCC
+(((((((..).))))))
+SSSSSSSHHSBSSSSSS
+NNNNNNNNNNNNNNNNN
+S1 1..6 "GGGGAU" 12..17 "AUCCCC"
+S2 7..7 "U" 10..10 "A"
+H1 8..9 "GA" (7,10) U:A 
+B1 11..11 "A" (10,7) A:U (6,12) U:A 
+segment1 7bp 1..7 GGGGAUU 10..17 AAAUCCCC

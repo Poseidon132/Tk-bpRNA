@@ -1,0 +1,14 @@
+#Name: bpRNA_PDB_325
+#Length: 17
+#PageNumber: 1
+GGUGAUUGAGUUCACCA
+(((((.(...)))))).
+SSSSSBSHHHSSSSSSE
+NNNNNNNNNNNNNNNNN
+S1 1..5 "GGUGA" 12..16 "UCACC"
+S2 7..7 "U" 11..11 "U"
+H1 8..10 "GAG" (7,11) U:U 
+B1 6..6 "U" (5,12) A:U (11,7) U:U 
+E1 17..17 "A" 
+NCBP1 7 U 11 U S2
+segment1 6bp 1..7 GGUGAUU 11..16 UUCACC

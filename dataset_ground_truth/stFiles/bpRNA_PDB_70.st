@@ -1,0 +1,12 @@
+#Name: bpRNA_PDB_70
+#Length: 13
+#PageNumber: 1
+GCGUCAAUUCGCA
+((((....)))).
+SSSSHHHHSSSSE
+NNNNNNNNNNNNN
+S1 1..4 "GCGU" 9..12 "UCGC"
+H1 5..8 "CAAU" (4,9) U:U 
+E1 13..13 "A" 
+NCBP1 4 U 9 U S1
+segment1 4bp 1..4 GCGU 9..12 UCGC

@@ -1,0 +1,12 @@
+#Name: bpRNA_CRW_34793
+#Length: 13
+#PageNumber: 1
+CCAAGUGGAUCAA
+..(.........)
+EESHHHHHHHHHS
+NNNNNNNNNNNNN
+S1 3..3 "A" 13..13 "A"
+H1 4..12 "AGUGGAUCA" (3,13) A:A 
+E1 1..2 "CC" 
+NCBP1 3 A 13 A S1
+segment1 1bp 3..3 A 13..13 A

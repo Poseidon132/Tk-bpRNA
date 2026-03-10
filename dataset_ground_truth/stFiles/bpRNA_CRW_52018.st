@@ -1,0 +1,7 @@
+#Name: bpRNA_CRW_52018
+#Length: 5
+#PageNumber: 0
+GGUUC
+.....
+EEEEE
+NNNNN

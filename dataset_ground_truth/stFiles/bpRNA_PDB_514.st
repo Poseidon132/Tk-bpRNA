@@ -1,0 +1,7 @@
+#Name: bpRNA_PDB_514
+#Length: 16
+#PageNumber: 0
+AGAGAAGAUCUUCUCU
+................
+EEEEEEEEEEEEEEEE
+NNNNNNNNNNNNNNNN

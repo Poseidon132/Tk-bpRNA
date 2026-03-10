@@ -1,0 +1,11 @@
+#Name: bpRNA_CRW_48302
+#Length: 17
+#PageNumber: 1
+GGGGGACUGAAAAUCCU
+..((((.......))))
+EESSSSHHHHHHHSSSS
+NNNNNNNNNNNNNNNNN
+S1 3..6 "GGGA" 14..17 "UCCU"
+H1 7..13 "CUGAAAA" (6,14) A:U 
+E1 1..2 "GG" 
+segment1 4bp 3..6 GGGA 14..17 UCCU
